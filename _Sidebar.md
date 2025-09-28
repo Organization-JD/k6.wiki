@@ -2,4 +2,4 @@
 
 ### [Instalaciones](Instalaciones)
 
-### [Contactanos](Contactanos)
+### [Contactos](Contactos)
