@@ -1,5 +1,5 @@
-### Header
+### [Hone](Home)
 
-### Body
+### [Instalaciones](Instalaciones)
 
-### Footer
+### [Contactanos](Contactanos)
