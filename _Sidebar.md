@@ -1,4 +1,4 @@
-### [Hone](Home)
+### [Home](Home)
 
 ### [Instalaciones](Instalaciones)
 
